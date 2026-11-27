@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#1d2230" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%9A%B2%3C/text%3E%3C/svg%3E" />
+  <title>Factory Cost Walk · VR</title>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="hud" class="hidden">
+    <div class="bar">
+      <div><div id="room" class="room">Factory Gate</div><div id="prog" class="prog"></div></div>
+      <div id="score" class="score">0</div>
+    </div>
+    <div class="tools">
+      <button id="snd" class="round" aria-label="Sound on or off">🔊</button>
+      <button id="vrbtn" class="round vr" aria-label="Enter Cardboard VR">
+        <svg viewBox="0 0 64 40" width="40" height="26" aria-hidden="true"><path d="M6 4h52a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H42l-6-8h-8l-6 8H6a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#fff"/><circle cx="18" cy="18" r="7" fill="#1d2230"/><circle cx="46" cy="18" r="7" fill="#1d2230"/></svg>
+      </button>
+    </div>
+  </div>
+  <button id="exitvr" class="hidden" aria-label="Exit VR">✕</button>
+  <div id="rotate" class="hidden"><div>↻<br/>Turn your phone sideways<br/>for Cardboard view</div></div>
+  <div id="start" class="screen">
+    <div class="card">
+      <div class="kicker">Management Accounting &amp; Control</div>
+      <h1>Factory Cost Walk</h1>
+      <p class="sub">Walk through <b>Pedalwala Cycles Ltd</b>, Ludhiana. Tag the costs, build the cost sheet and uncover what activity-based costing reveals.</p>
+      <div class="how">
+        <div>👀 <b>Look</b> by turning your phone (or drag the screen).</div>
+        <div>🎯 <b>Choose</b> by pointing the centre dot at something and tapping, or keep looking for 2 seconds.</div>
+        <div>➡️ <b>Move</b> by choosing the arrows on the floor.</div>
+      </div>
+      <div class="btns">
+        <button id="go" class="big">▶ Start</button>
+        <button id="govr" class="big alt">🥽 Start in Cardboard VR</button>
+      </div>
+      <div id="loading" class="note">Loading the factory…</div>
+      <div id="datanote" class="note warn hidden"></div>
+    </div>
+  </div>
+  <div id="namebox" class="screen hidden">
+    <div class="card">
+      <h2>Well done!</h2>
+      <p id="nameSummary" class="sub"></p>
+      <label for="nm">Your name (optional)</label>
+      <input id="nm" maxlength="40" autocomplete="name" placeholder="e.g. Riya Sharma" />
+      <div class="btns"><button id="saveName" class="big">Save</button><button id="skipName" class="big alt">Back to the yard</button></div>
+      <div id="saved" class="note"></div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

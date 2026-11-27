@@ -1,0 +1,10 @@
+{
+  "fuse_ms": 1700,
+  "points_correct": 100,
+  "fade_ms": 380,
+  "stereo_fov": 80,
+  "normal_fov": 70,
+  "eye_separation": 0.064,
+  "LEADERBOARD_URL": "",
+  "class_code": "MAC-TRIAL"
+}

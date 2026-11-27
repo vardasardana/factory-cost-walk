@@ -1,0 +1,71 @@
+{
+  "company": {
+    "name": "Pedalwala Cycles Ltd",
+    "city": "Ludhiana",
+    "product": "Roadster bicycle",
+    "period": "October",
+    "units": 200,
+    "selling_price": 5800
+  },
+  "briefing": [
+    "Welcome to Pedalwala Cycles Ltd, Ludhiana.",
+    "In October the company made and sold 200 Roadster bicycles. There was no opening or closing stock.",
+    "Walk through the store, the machine shop and the costing office. Tag every cost you find, build the cost sheet, then visit the ABC hall.",
+    "Look at a glowing object and press the button (or keep looking) to open it."
+  ],
+  "categories": [
+    "Direct material",
+    "Direct labour",
+    "Direct expenses",
+    "Factory overhead",
+    "Office & admin overhead",
+    "Selling & distribution overhead"
+  ],
+  "items": [
+    { "id": "steel", "room": "store", "model": "coils", "title": "Steel tube coils", "text": "Steel tubes cut and welded into the frames of the 200 bicycles made in October.", "amount": 520000, "answer": "Direct material", "explain": "The steel becomes part of every bicycle and can be traced to each unit, so it is direct material." },
+    { "id": "rent", "room": "store", "model": "rentboard", "title": "Factory shed rent", "text": "Monthly rent for the factory shed where all the bicycles are made.", "amount": 60000, "answer": "Factory overhead", "explain": "Rent of the factory is a production cost but cannot be traced to any one bicycle, so it is factory overhead." },
+    { "id": "van", "room": "store", "model": "van", "title": "Delivery van to dealers", "text": "Fuel and driver's salary for the van that takes finished bicycles to dealers.", "amount": 25000, "answer": "Selling & distribution overhead", "explain": "Carrying finished goods to customers happens after production, so it is a distribution overhead." },
+    { "id": "commission", "room": "store", "model": "commission", "title": "Salesmen's commission", "text": "Commission paid to salesmen on the bicycles they sold to dealers.", "amount": 30000, "answer": "Selling & distribution overhead", "explain": "Commission is paid to win sales, not to make the product, so it is a selling overhead." },
+    { "id": "welder", "room": "machine", "model": "welder", "title": "Frame welder's wages", "text": "Wages of the workers who weld the frames, paid for each frame they weld.", "amount": 150000, "answer": "Direct labour", "explain": "These workers convert the steel into frames and their wages can be traced to each bicycle, so it is direct labour." },
+    { "id": "royalty", "room": "machine", "model": "royalty", "title": "Royalty on the gear design", "text": "Royalty of ₹250 paid to the patent holder for every bicycle made (200 × ₹250).", "amount": 50000, "answer": "Direct expenses", "explain": "The royalty is charged per unit made, so it can be traced to each bicycle. It is neither material nor labour, so it is a direct expense." },
+    { "id": "power", "room": "machine", "model": "meter", "title": "Factory electricity", "text": "Electricity bill of the factory. One meter covers all the machines and lights.", "amount": 40000, "answer": "Factory overhead", "explain": "Power is used in production, but one shared meter means it cannot be traced to a single bicycle, so it is factory overhead." },
+    { "id": "depn", "room": "machine", "model": "press", "title": "Depreciation of the bending press", "text": "Depreciation for October on the press that bends tubes for all frames.", "amount": 30000, "answer": "Factory overhead", "explain": "Depreciation of factory machinery is an indirect production cost, so it is factory overhead." },
+    { "id": "supervisor", "room": "machine", "model": "supervisor", "title": "Shop-floor supervisor's salary", "text": "Monthly salary of the supervisor who oversees all workers in the machine shop.", "amount": 20000, "answer": "Factory overhead", "explain": "The supervisor does not work on any one bicycle. This is indirect labour, which is part of factory overhead." },
+    { "id": "audit", "room": "office", "model": "files", "title": "Audit fee and head-office salaries", "text": "Statutory audit fee and salaries of the head-office accounts staff for October.", "amount": 45000, "answer": "Office & admin overhead", "explain": "These costs run the company as a whole, not the factory or sales, so they are office and administration overhead." }
+  ],
+  "costsheet": {
+    "intro": "All your tags are now on the costing board. Build the cost sheet for October, one line at a time.",
+    "steps": [
+      { "line": "Prime cost", "value": 720000, "q": "Which line comes first on the cost sheet?", "options": ["Prime cost ₹7,20,000", "Prime cost ₹6,70,000", "Works cost ₹7,20,000"], "answer": "Prime cost ₹7,20,000", "explain": "Prime cost = Direct material ₹5,20,000 + Direct labour ₹1,50,000 + Direct expenses ₹50,000 = ₹7,20,000." },
+      { "line": "Works cost", "value": 870000, "q": "What is the next line?", "options": ["Works cost ₹9,15,000", "Works cost ₹8,70,000", "Cost of production ₹8,70,000"], "answer": "Works cost ₹8,70,000", "explain": "Works (factory) cost = Prime cost ₹7,20,000 + Factory overhead ₹1,50,000 = ₹8,70,000." },
+      { "line": "Cost of production", "value": 915000, "q": "What is the next line?", "options": ["Cost of sales ₹9,15,000", "Cost of production ₹9,25,000", "Cost of production ₹9,15,000"], "answer": "Cost of production ₹9,15,000", "explain": "Cost of production = Works cost ₹8,70,000 + Office & admin overhead ₹45,000 = ₹9,15,000. With no stock, this is also the cost of goods sold." },
+      { "line": "Cost of sales", "value": 970000, "q": "What is the next line?", "options": ["Cost of sales ₹9,70,000", "Cost of sales ₹9,45,000", "Prime cost ₹9,70,000"], "answer": "Cost of sales ₹9,70,000", "explain": "Cost of sales = Cost of production ₹9,15,000 + Selling & distribution overhead ₹55,000 = ₹9,70,000." },
+      { "line": "Cost per bicycle", "value": 4850, "q": "200 bicycles were made and sold. What is the total cost per bicycle?", "options": ["₹4,575", "₹4,850", "₹3,600"], "answer": "₹4,850", "explain": "Cost per bicycle = Cost of sales ₹9,70,000 ÷ 200 = ₹4,850." },
+      { "line": "Profit", "value": 190000, "q": "Each bicycle sells for ₹5,800. What is the profit for October?", "options": ["₹2,45,000", "₹4,40,000", "₹1,90,000"], "answer": "₹1,90,000", "explain": "Sales = 200 × ₹5,800 = ₹11,60,000. Profit = ₹11,60,000 − Cost of sales ₹9,70,000 = ₹1,90,000." }
+    ]
+  },
+  "abc": {
+    "intro": [
+      "Pedalwala also makes a Custom Racer in small batches, built to each customer's order.",
+      "Factory overhead of ₹6,00,000 is charged at ₹250 per direct labour hour.",
+      "Roadster: 2,000 units, 1 labour hour each, direct cost ₹3,000 per unit.",
+      "Custom Racer: 200 units, 2 labour hours each, direct cost ₹3,500 per unit.",
+      "Visit each activity station and pick the cost driver."
+    ],
+    "products": [
+      { "name": "Roadster", "units": 2000, "dlh_per_unit": 1, "direct_cost": 3000, "price": 3600 },
+      { "name": "Custom Racer", "units": 200, "dlh_per_unit": 2, "direct_cost": 3500, "price": 5000 }
+    ],
+    "overhead_total": 600000,
+    "activities": [
+      { "id": "setup", "model": "setup", "title": "Machine set-up bay", "cost": 240000, "text": "Machines are reset before each batch. Roadster: 10 set-ups. Custom Racer: 30 set-ups. Cost of this activity: ₹2,40,000.", "driver": "Number of set-ups", "counts": [10, 30], "options": ["Units produced", "Number of set-ups", "Direct labour hours"], "explain": "Set-up cost rises with every new batch, not with units made. Rate = ₹2,40,000 ÷ 40 set-ups = ₹6,000 per set-up." },
+      { "id": "inspect", "model": "inspect", "title": "Quality inspection desk", "cost": 160000, "text": "Each batch is inspected before it moves on. Roadster: 20 inspections. Custom Racer: 60 inspections. Cost of this activity: ₹1,60,000.", "driver": "Number of inspections", "counts": [20, 60], "options": ["Number of inspections", "Machine hours", "Units produced"], "explain": "Inspection cost depends on how many inspections are done. Rate = ₹1,60,000 ÷ 80 inspections = ₹2,000 per inspection." },
+      { "id": "moves", "model": "forklift", "title": "Material handling", "cost": 200000, "text": "A forklift moves parts between the store and the lines. Roadster: 40 moves. Custom Racer: 60 moves. Cost of this activity: ₹2,00,000.", "driver": "Number of material moves", "counts": [40, 60], "options": ["Direct labour hours", "Weight of bicycles sold", "Number of material moves"], "explain": "Handling cost follows the number of trips the forklift makes. Rate = ₹2,00,000 ÷ 100 moves = ₹2,000 per move." }
+    ],
+    "questions": [
+      { "q": "Using these three activity rates, what is the ABC overhead per Custom Racer?", "options": ["₹500", "₹3,000", "₹2,100"], "answer": "₹2,100", "explain": "Racer overhead = 30 × ₹6,000 + 60 × ₹2,000 + 60 × ₹2,000 = ₹4,20,000. ÷ 200 units = ₹2,100 per Racer." },
+      { "q": "Which product did the labour-hour method under-cost?", "options": ["Roadster", "Custom Racer", "Neither"], "answer": "Custom Racer", "explain": "Labour hours charged the Racer only ₹500 overhead. ABC shows ₹2,100, because small custom batches need many set-ups, inspections and moves." },
+      { "q": "At a price of ₹5,000, what does ABC show for each Custom Racer?", "options": ["Profit of ₹1,000", "Loss of ₹600", "Profit of ₹1,500"], "answer": "Loss of ₹600", "explain": "ABC cost = ₹3,500 direct + ₹2,100 overhead = ₹5,600. Price ₹5,000 − ₹5,600 = loss of ₹600. The labour-hour method showed a profit of ₹1,000 (₹5,000 − ₹4,000)." }
+    ]
+  }
+}

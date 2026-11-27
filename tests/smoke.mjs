@@ -1,0 +1,11 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
+const errs = []; p.on('console', (m) => { if (['error', 'warning'].includes(m.type())) errs.push(m.type() + ': ' + m.text()); }); p.on('pageerror', (e) => errs.push('PAGEERR ' + e.message));
+await p.goto('http://localhost:4180/');
+await p.waitForFunction(() => window.__FCW?.ready, null, { timeout: 30000 });
+await p.screenshot({ path: 'shots/_start.png' });
+await p.click('#go'); await p.waitForTimeout(1500);
+await p.screenshot({ path: 'shots/_gate.png' });
+console.log(errs.join('\n'));
+await b.close();
